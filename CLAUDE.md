@@ -30,15 +30,24 @@ Use the Task tool with these specialized subagents for appropriate tasks:
 
 ## Quick Start
 
+**Backend (FastAPI):**
 ```bash
-# Backend
 cd server
-uv run python main.py
-
-# Frontend
-cd client
-npm install && npm run dev
+pip install -r requirements.txt  # One-time setup
+python main.py                    # Starts on http://localhost:8001
 ```
+
+**Frontend (Vue 3 + Vite):**
+```bash
+cd client
+npm install      # One-time setup
+npm run dev      # Starts on http://localhost:3000
+```
+
+**Data Storage:**
+- In-memory mock data loaded from JSON files in `server/data/`
+- No database (SQLite or otherwise) - all data resets on server restart
+- Changes to data do not persist between restarts
 
 ## Key Patterns
 
@@ -72,3 +81,4 @@ npm install && npm run dev
 - Status: green/blue/yellow/red
 - Charts: Custom SVG, CSS Grid for layouts
 - No emojis in UI
+- The frontend uses Tailwind CSS utility classes. Prefer Tailwind over custom CSS.

@@ -6,6 +6,7 @@ export default {
     orders: '注文',
     finance: '財務',
     demandForecast: '需要予測',
+    restocking: '補充',
     companyName: '触媒コンポーネンツ',
     subtitle: '在庫管理システム'
   },
@@ -378,5 +379,57 @@ export default {
     'Premier Industries': 'プレミア工業',
     'Stellar Components Ltd': 'ステラコンポーネンツ',
     'Dynamic Systems Ltd': 'ダイナミックシステムズ'
+  },
+
+  // Restocking
+  restocking: {
+    title: '予算ベースの補充',
+    description: '予算制約内で在庫補充を最適化',
+    budgetLabel: '利用可能予算',
+    budgetPlaceholder: '予算額を入力（例：50000）',
+    analyzeButton: '補充ニーズを分析',
+    totalBudget: '総予算',
+    allocated: '割当済',
+    utilized: '使用済',
+    itemsRecommended: '推奨アイテム',
+    from: '/',
+    analyzed: '分析済',
+    budgetRemaining: '残り',
+    coverageMetrics: '影響指標',
+    criticalItemsFixed: '重要アイテム対処',
+    backlogAddressed: 'バックログ対処',
+    demandCovered: '需要カバー率',
+    stockoutsPrevented: '欠品防止',
+    recommendations: '推奨アイテム',
+    selected: '選択済',
+    selectAll: 'すべて選択',
+    deselectAll: 'すべて解除',
+    createOrders: '発注書作成',
+    noRecommendations: 'すべての在庫レベルは適切です。補充は不要です。',
+    tiers: {
+      critical: '重要',
+      high_demand: '高需要',
+      backlog: 'バックログ',
+      preventive: '予防的'
+    },
+    table: {
+      sku: 'SKU',
+      item: 'アイテム',
+      tier: 'ティア',
+      currentStock: '現在庫',
+      suggestedQty: '推奨数量',
+      unitCost: '単価',
+      totalCost: '合計コスト',
+      priority: '優先度',
+      reasoning: '理由'
+    },
+    approvalTitle: '発注書を承認',
+    totalItems: '合計アイテム',
+    totalCost: '合計コスト',
+    itemsToOrder: '発注アイテム',
+    expectedDelivery: '予定納期',
+    notes: '備考',
+    notesPlaceholder: '特別な指示や備考を追加...',
+    confirmOrders: '確認して発注書作成'
   }
 }

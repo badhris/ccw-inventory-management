@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -323,6 +324,60 @@ export default {
     search: 'Search',
     filter: 'Filter',
     export: 'Export',
-    items: 'items'
+    items: 'items',
+    retry: 'Retry',
+    optional: 'optional'
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Budget-Based Restocking',
+    description: 'Optimize inventory replenishment within budget constraints',
+    budgetLabel: 'Available Budget',
+    budgetPlaceholder: 'Enter budget amount (e.g., 50000)',
+    analyzeButton: 'Analyze Restocking Needs',
+    totalBudget: 'Total Budget',
+    allocated: 'Allocated',
+    utilized: 'utilized',
+    itemsRecommended: 'Items Recommended',
+    from: 'from',
+    analyzed: 'analyzed',
+    budgetRemaining: 'Remaining',
+    coverageMetrics: 'Impact Metrics',
+    criticalItemsFixed: 'Critical Items Addressed',
+    backlogAddressed: 'Backlog Items Addressed',
+    demandCovered: 'Demand Coverage',
+    stockoutsPrevented: 'Stockouts Prevented',
+    recommendations: 'Recommended Items',
+    selected: 'selected',
+    selectAll: 'Select All',
+    deselectAll: 'Deselect All',
+    createOrders: 'Create Purchase Orders',
+    noRecommendations: 'All inventory levels are adequate. No restocking needed.',
+    tiers: {
+      critical: 'Critical',
+      high_demand: 'High Demand',
+      backlog: 'Backlog',
+      preventive: 'Preventive'
+    },
+    table: {
+      sku: 'SKU',
+      item: 'Item',
+      tier: 'Tier',
+      currentStock: 'Current',
+      suggestedQty: 'Suggested Qty',
+      unitCost: 'Unit Cost',
+      totalCost: 'Total Cost',
+      priority: 'Priority',
+      reasoning: 'Reasoning'
+    },
+    approvalTitle: 'Approve Purchase Orders',
+    totalItems: 'Total Items',
+    totalCost: 'Total Cost',
+    itemsToOrder: 'Items to Order',
+    expectedDelivery: 'Expected Delivery Date',
+    notes: 'Notes',
+    notesPlaceholder: 'Add any special instructions or notes...',
+    confirmOrders: 'Confirm & Create Orders'
   }
 }
